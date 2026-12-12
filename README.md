@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Shivaay
+# 💫 Hi 👋, I'm Priyanshu Yadav (Shivaay / Shivaay20005)
 **A passionate Developer || Bot Builder || Cyber Learner || From Bharat**
 # 💫 About Me:
 🌟**I’m Shivaay, a Computer Science student from Delhi University and a developer who loves building real-world apps, bots, AI tools, automation scripts, and security utilities.<br>I turn ideas into fully working projects — fast, clean, and practical.<br><br>🤝 I’m Looking to Collaborate On<br><br>Bots Development<br><br>Android App Development<br><br>Backend APIs<br><br>AI-powered & security-focused tools<br><br>🤝 I’m Looking for Help With<br><br>Scalable app architecture (clean, modular patterns)<br><br>Advanced Telegram Bot development<br><br>Strengthening the Cyber Security knowledge<br><br>🌱 What I’m Currently Learning<br><br>Android Development, Web Development, Networking, AI tools, and core Cyber Security fundamentals — while continuously building production-level apps, utilities, and automation tools.**
@@ -12,7 +12,8 @@
 ## 🎵 Featured Projects
 - **[ShivaayMusic (Android)](https://github.com/Shivaay20005/shivaaymusic)** — Ad-free cross-platform music streaming app built with Flutter & Material Design 3 ([Latest Release](https://github.com/Shivaay20005/shivaaymusic/releases/latest))
 - **[ShivaayMusic (Windows)](https://github.com/Shivaay20005/ShivaayMusic-Windows-release)** — Windows desktop installer (EXE) & portable build ([Latest Release](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest))
-- **[Official Website](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
+- **[Damroo App](https://github.com/Shivaay20005/damroo-app)** · **[PDF Dark Mode Convertor](https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)** · **[ShivaayNet](https://github.com/Shivaay20005/ShivaayNet-app)** · **[Prolog AI](https://github.com/Shivaay20005/Prolog-Programming-)** · **[DU / ANDC Portal](https://github.com/Shivaay20005/College_Portal_-Shivaay)**
+- **[Portfolio](https://shivaay20005.github.io/)** | **[ShivaayMusic Website](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bhole_lover_shivaay_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Shivaay20005@gmail.com) 
