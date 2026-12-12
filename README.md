@@ -15,6 +15,11 @@
 - **[Damroo App](https://github.com/Shivaay20005/damroo-app)** · **[PDF Dark Mode Convertor](https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)** · **[ShivaayNet](https://github.com/Shivaay20005/ShivaayNet-app)** · **[Prolog AI](https://github.com/Shivaay20005/Prolog-Programming-)** · **[DU / ANDC Portal](https://github.com/Shivaay20005/College_Portal_-Shivaay)**
 - **[Portfolio](https://shivaay20005.github.io/)** | **[ShivaayMusic Website](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
 
+### 🛠️ Other Apps, AI & Developer Tools
+- **Media & Sharing:** ShivaayTube, ShivaayCast, ShivaayShare, Audio Processor API
+- **AI & Bots:** Shivaay AI, OpenCaption, Chatbot APIs, Telegram Automation & File-Sharing Bots
+- **Mobile & Desktop Utilities:** ShivaayCode Mobile IDE, Astro Shivaay (ML), Screen Time Coach, Screen Recorder, Windows Cleaner
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bhole_lover_shivaay_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Shivaay20005@gmail.com) 
 
