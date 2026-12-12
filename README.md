@@ -9,6 +9,11 @@
 </div>
 
 
+## 🎵 Featured Projects
+- **[ShivaayMusic (Android)](https://github.com/Shivaay20005/shivaaymusic)** — Ad-free cross-platform music streaming app built with Flutter & Material Design 3 ([Latest Release](https://github.com/Shivaay20005/shivaaymusic/releases/latest))
+- **[ShivaayMusic (Windows)](https://github.com/Shivaay20005/ShivaayMusic-Windows-release)** — Windows desktop installer (EXE) & portable build ([Latest Release](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest))
+- **[Official Website](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bhole_lover_shivaay_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Shivaay20005@gmail.com) 
 
