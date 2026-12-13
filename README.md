@@ -9,11 +9,13 @@
 </div>
 
 
-## 🎵 Featured Projects
-- **[ShivaayMusic (Android)](https://github.com/Shivaay20005/shivaaymusic)** — Ad-free cross-platform music streaming app built with Flutter & Material Design 3 ([Latest Release](https://github.com/Shivaay20005/shivaaymusic/releases/latest))
-- **[ShivaayMusic (Windows)](https://github.com/Shivaay20005/ShivaayMusic-Windows-release)** — Windows desktop installer (EXE) & portable build ([Latest Release](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest))
-- **[Damroo App](https://github.com/Shivaay20005/damroo-app)** · **[PDF Dark Mode Convertor](https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)** · **[ShivaayNet](https://github.com/Shivaay20005/ShivaayNet-app)** · **[Prolog AI](https://github.com/Shivaay20005/Prolog-Programming-)** · **[DU / ANDC Portal](https://github.com/Shivaay20005/College_Portal_-Shivaay)**
-- **[Portfolio](https://shivaay20005.github.io/)** | **[ShivaayMusic Website](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
+## 🎵 Featured Projects & Official Downloads
+- **[ShivaayMusic Official Download Hub (v1.0.13)](https://shivaay20005.github.io/shivaaymusic.html)** — Free, ad-free music streaming app (Material Design 3 / Flutter)
+  - **Android (v1.0.13):** [ARM64 APK](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk) · [Universal APK](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk) · [Latest Releases](https://github.com/Shivaay20005/shivaaymusic/releases/latest) · [Repo](https://github.com/Shivaay20005/shivaaymusic)
+  - **Windows (v1.0.13):** [Setup Installer (.exe)](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe) · [Portable (.zip)](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip) · [Latest Releases](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest) · [Repo](https://github.com/Shivaay20005/ShivaayMusic-Windows-release)
+- **[MetadaMedia](https://metadataremove.vercel.app/)** — Free, 100% client-side lossless photo & video metadata, EXIF, GPS, C2PA AI label & watermark remover
+- **[Damroo App (v1.0.2)](https://github.com/Shivaay20005/damroo-app/releases/latest)** · **[PDF Dark Mode Convertor](https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/)** · **[ShivaayNet](https://github.com/Shivaay20005/ShivaayNet-app)** · **[Prolog AI](https://github.com/Shivaay20005/Prolog-Programming-)** · **[DU / ANDC Portal](https://github.com/Shivaay20005/College_Portal_-Shivaay/)**
+- **[Developer Hub](https://shivaay20005.github.io/)** | **[ShivaayMusic Web](https://shivaaymusic.netlify.app/)** | **[Privacy Policy](https://shivaay20005.github.io/shivaaymusic-privacy.html)**
 
 ### 🛠️ Other Apps, AI & Developer Tools
 - **Media & Sharing:** ShivaayTube, ShivaayCast, ShivaayShare, Audio Processor API
